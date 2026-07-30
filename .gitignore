@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.vscode/
+.idea/
+.DS_Store
+build/
+install/
+log/
+weights/
+data/
+runs/
+*.bag
+*.db3
