@@ -1,0 +1,32 @@
+---
+description: Harness rules for the autonomous_ws source workspace
+globs:
+alwaysApply: true
+---
+
+# autonomous_ws — Harness Rules
+
+This is the source workspace (ROS packages per robot type), a separate git repository
+(`KEMAL-MUDIE/autonomous_ws`). The monorepo (`autonomous_systems`, sibling path) holds
+Dockerfiles, compose, fleet registry, and the harness governance at `shared/harness/`.
+
+## Canonical Standards
+
+- Read the monorepo's `HARNESS.md` and `shared/harness/GITHUB_GOVERNANCE.md`.
+- Branch: `<type>/<project>/<task-id>-<short-description>` (e.g.
+  `feat/perception/WS-101-add-depth-node`).
+- Commit: `<type>(<scope>): <imperative summary> [<task-id>]` + Why/What/Validation/Risks +
+  Task/Agent-Role/Agent-Tool/Harness-Run.
+- Never push directly to `main`; integrate via PRs.
+- Approval levels 3+ require human approval.
+
+## Structure
+
+Each type dir follows: `config/`, `launch/`, `scripts/`, `src/`, `tests/`. Keep the
+filesystem↔registry mapping aligned with the monorepo `gd_bench/robot_registry.py` types.
+
+## Tools
+
+- Vicoa, Muse Code, Cursor 3.4 setups: monorepo `shared/harness/tools/`.
+- This workspace is a peer repo in the Cursor multi-repo environment (see
+  `.cursor/environment.json`).

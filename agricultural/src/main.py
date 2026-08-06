@@ -1,4 +1,4 @@
-"""Agricultural Vehicle — main entry point.
+"""Agricultural — main entry point.
 
 TODO: implement agricultural control, perception, planning pipeline.
 """

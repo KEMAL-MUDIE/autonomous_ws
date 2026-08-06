@@ -1,4 +1,4 @@
-"""Marine Vehicle — main entry point.
+"""Marine — main entry point.
 
 TODO: implement marine control, perception, planning pipeline.
 """

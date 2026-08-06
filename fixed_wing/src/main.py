@@ -1,4 +1,4 @@
-"""Fixed-Wing UAV — main entry point.
+"""Fixed wing — main entry point.
 
 TODO: implement fixed_wing control, perception, planning pipeline.
 """

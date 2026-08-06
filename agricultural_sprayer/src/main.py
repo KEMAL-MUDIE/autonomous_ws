@@ -1,4 +1,4 @@
-"""Agricultural Sprayer Drone — main entry point.
+"""Agricultural sprayer — main entry point.
 
 TODO: implement agricultural_sprayer control, perception, planning pipeline.
 """

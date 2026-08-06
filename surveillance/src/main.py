@@ -1,4 +1,4 @@
-"""Surveillance Drone — main entry point.
+"""Surveillance — main entry point.
 
 TODO: implement surveillance control, perception, planning pipeline.
 """

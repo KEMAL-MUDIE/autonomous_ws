@@ -1,0 +1,54 @@
+# Project Manifest — autonomous_ws
+# Complies with HARNESS.md §4 (Current-State Inventory) and PDF3 deliverable #5.
+
+name: autonomous_ws
+description: ROS2 source workspace repo — one directory per robot type (29 types)
+type: guidedog
+# type deviates from the RobotType contract on purpose: autonomous_ws is a source
+# workspace repo, not a container. guidedog keeps it registry-addressable for
+# fleet_status.py consumers (same convention as gd_bench).
+status: active
+repository:
+  name: autonomous_ws
+  default_branch: main
+
+services: []
+
+commands:
+  build: null
+  test: python3 -m py_compile guidedog/src/main.py guidedog/src/__init__.py
+  validate: python3 -m py_compile $(find . -name "*.py" -not -path "./.git/*")
+
+base_image: "none (source workspace repo, no containers)"
+
+paths:
+  dockerfile: null
+  compose: null
+  config: null
+  scripts:
+    - HARNESS.md
+    - PROJECT.md
+    - README.md
+
+environments: []
+
+owners:
+  - GuideDog-ETRI autonomous systems team
+
+dependencies:
+  - autonomous_systems (sibling monorepo: harness, robot_registry.py, scaffold template)
+  - gd_dockers (active gd_drone/gd_swarm/gd_vehicle stacks)
+  - shared/harness (git scripts, templates)
+
+risks:
+  - workspace↔registry drift: registry keys must match workspace dirs or fleet_status shows "·"
+  - schema deviation: autonomous_ws is a source workspace repo; type/base_image/services do not map to a robot type
+  - scaffolded src/main.py placeholders are overwritten on regeneration (canonical label format)
+  - gd_drone/gd_swarm/gd_vehicle are active workspaces — do not scaffold over them
+
+acceptance_tests:
+  - every robot_registry.py type resolves to a workspace dir and vice-versa (29 ↔ 29)
+  - python3 -m py_compile on all workspace Python files
+  - each workspace has src/ launch/ config/ scripts/ tests/
+
+tmux_session: autonomous_ws

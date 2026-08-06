@@ -1,4 +1,4 @@
-"""Construction Vehicle — main entry point.
+"""Construction — main entry point.
 
 TODO: implement construction control, perception, planning pipeline.
 """

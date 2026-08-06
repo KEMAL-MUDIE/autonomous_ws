@@ -1,4 +1,4 @@
-"""Racing Drone — main entry point.
+"""Racing — main entry point.
 
 TODO: implement racing control, perception, planning pipeline.
 """

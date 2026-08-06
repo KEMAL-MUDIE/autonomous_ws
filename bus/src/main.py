@@ -1,4 +1,4 @@
-"""Autonomous Bus — main entry point.
+"""Bus — main entry point.
 
 TODO: implement bus control, perception, planning pipeline.
 """

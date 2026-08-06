@@ -1,4 +1,4 @@
-"""Delivery Drone — main entry point.
+"""Delivery — main entry point.
 
 TODO: implement delivery control, perception, planning pipeline.
 """

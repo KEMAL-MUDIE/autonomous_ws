@@ -1,4 +1,4 @@
-"""Mining Vehicle — main entry point.
+"""Mining — main entry point.
 
 TODO: implement mining control, perception, planning pipeline.
 """

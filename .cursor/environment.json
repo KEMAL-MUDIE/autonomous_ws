@@ -1,0 +1,33 @@
+{
+  "version": "1",
+  "name": "autonomous-ws-harness",
+  "repos": [
+    {
+      "url": "https://github.com/KEMAL-MUDIE/autonomous_ws.git",
+      "branch": "main",
+      "path": "autonomous_ws"
+    },
+    {
+      "url": "https://github.com/KEMAL-MUDIE/autonomous_systems.git",
+      "branch": "main",
+      "path": "autonomous_systems"
+    }
+  ],
+  "secrets": [],
+  "egress": {
+    "allow": [
+      "github.com",
+      "registry.npmjs.org",
+      "pypi.org",
+      "files.pythonhosted.org",
+      "crates.io",
+      "docker.io",
+      "ghcr.io",
+      "vicoa.ai",
+      "dev.meta.ai",
+      "api.anthropic.com",
+      "api.openai.com",
+      "opencode.ai"
+    ]
+  }
+}

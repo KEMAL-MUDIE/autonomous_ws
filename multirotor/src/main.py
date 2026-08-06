@@ -1,4 +1,4 @@
-"""Multirotor Drone — main entry point.
+"""Multirotor — main entry point.
 
 TODO: implement multirotor control, perception, planning pipeline.
 """
